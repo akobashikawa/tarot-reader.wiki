@@ -12,15 +12,15 @@ Sin embargo no resultó tan fácil encontrar una respuesta clara a mi pregunta. 
 
 Hasta que encontré un sitio web que parecía sintonizar con lo que buscaba: [The Wandering Hermit](http://thewanderinghermit.com/x-tarot/start.htm)
 
-La respuesta corta es esta: Cada carta tiene un significado y puede ocupar una posición, que también tiene un significado. Una lectura trata de sintetizar ambas cosas en un mensaje.
+La respuesta corta es esta: Cada carta tiene un significado y puede ocupar una posición, que también tiene un significado. Significado por carta y significado de su posición. Una lectura trata de sintetizar ambas cosas en un mensaje.
 
-Un conjunto de posiciones con sus significados se llama lance o tirada (o spread, en inglés).
+Un conjunto de posiciones con sus significados se llama **lance** o **tirada** (o _spread_, en inglés).
 
 Por ejemplo, usando el lance PASADO-PRESENTE-FUTURO, barajamos mientras pensamos en un tema o pregunta, luego tomamos una carta para el presente, luego otra para el pasado y luego una tercera para el futuro. Digamos que tenemos algo como:
 
-PRESENTE: 3 de oros : Aprendizaje
-PASADO: Reina de espadas : Femenino, inteligencia, experiencia, hacia el futuro
-FUTURO: 5 de espadas : Recoger experiencias
+- PRESENTE: 3 de oros : Aprendizaje
+- PASADO: Reina de espadas : Femenino, inteligencia, experiencia, hacia el futuro
+- FUTURO: 5 de espadas : Recoger experiencias
 
 LECTURA: Hace poco, una mujer, con experiencia, te ayudó a mirar mejor hacia el futuro. Así, te encuentras aprendiendo algo en el que puedes conseguir maestría. Irás recogiendo experiencias de tus victorias sobre los retos que se te presenten.
 
