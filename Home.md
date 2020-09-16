@@ -31,9 +31,11 @@ Pienso ahora que el tarot es una especie de facilitador para que nuestra intuici
 
 # Azar
 
-En mis primeras lecturas, esperaba encontrar bastante azar. Después de todo, se sacan cartas al azar. Sin embargo, me fui inclinando ante la evidencia de que había algo más.
+En mis primeras lecturas, esperaba encontrar bastante azar. Quizás lecturas sin sentido. Después de todo, se sacan cartas al azar, y estaba recién aprendiendo. Para mi sorpresa, no fue así. Desde el comienzo, las lecturas tenían sentido y hasta cierta personalidad. Poco a poco, me fui inclinando ante la evidencia de que había algo más.
 
-Es cierto que las cartas obtenidas en una tirada pueden ser diferentes cada vez. Sin embargo, por alguna razón, las lecturas en torno a ella no parecen surgidas del azar, ni siquiera haciéndolas mecánicamente con una tabla. Puede que no se repitan, pero son como diferentes partes de un mensaje consistente.
+Las cartas obtenidas en una tirada pueden ser diferentes cada vez. Sin embargo, por alguna razón, las lecturas en torno a ella no parecen surgidas del azar, ni siquiera haciéndolas mecánicamente con una tabla. Puede que no se repitan, pero son como diferentes partes de un mensaje consistente.
+
+Hay formas místicas de explicarlo. Por mi parte, yo pienso que accedemos a una fuente de conocimiento interna, quizás propia, quizás colectiva, quizás superior. Quizás todo eso junto.
 
 Te invito a experimentarlo.
 
